@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "customizeyourskin",
+  "version": "${version}",
+  "name": "Customize Your Skin",
+  "description": "Try on clothing and accessories, preview your skin and update your Minecraft profile.",
+  "license": "CC0-1.0",
+  "icon": "assets/customizeyourskin/wardrobe-icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.alternative.customizeyourskin.CustomizeYourSkinClient"]
+  },
+  "mixins": ["customizeyourskin.client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

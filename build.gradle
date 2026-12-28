@@ -1,0 +1,89 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+	id 'maven-publish'
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"customizeyourskin" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+java {
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName"}
+	}
+}
+
+def verifyWardrobe = tasks.register("verifyWardrobe") {
+	def assets = layout.projectDirectory.dir("src/main/resources/assets/customizeyourskin")
+	inputs.dir(assets)
+	doLast {
+		def catalog = new groovy.json.JsonSlurper().parse(assets.file("wardrobe.json").asFile)
+		def ids = new HashSet()
+		(catalog.keySet() + ['FAVORITES', 'CUSTOM']).each { category ->
+			def sprite = assets.file("textures/categories/${category.toLowerCase(Locale.ROOT)}.png").asFile
+			def pixels = javax.imageio.ImageIO.read(sprite)
+			if (pixels?.width != 16 || pixels?.height != 16) {
+				throw new GradleException("Expected a 16x16 category icon for $category")
+			}
+		}
+		catalog.each { category, entries ->
+			entries.each { item ->
+				if (!item.id || !ids.add(item.id)) {
+					throw new GradleException("Missing or repeated ID in $category ($item.id)")
+				}
+				def layer = javax.imageio.ImageIO.read(assets.file("textures/accessories/$item.layer").asFile)
+				if (layer?.width != 64 || layer?.height != 64) {
+					throw new GradleException("Invalid PNG for $category/$item.id")
+				}
+			}
+		}
+		logger.lifecycle("Checked ${ids.size()} wardrobe items")
+	}
+}
+tasks.named("check") { dependsOn(verifyWardrobe) }
+
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			from components.java
+		}
+	}
+
+}
+

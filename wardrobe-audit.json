@@ -1,0 +1,697 @@
+{
+  "namespace": "customizeyourskin",
+  "layerOrder": [
+    "BASE",
+    "PANTS",
+    "SHOES",
+    "SHIRTS",
+    "OUTERWEAR",
+    "ACCESSORIES",
+    "GLASSES",
+    "BANDANAS",
+    "HATS",
+    "SUITS"
+  ],
+  "items": [
+    {
+      "category": "SUITS",
+      "id": "suit1",
+      "layer": "textures/accessories/suit_1.png",
+      "icon": "textures/icons/icon_suit_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit2",
+      "layer": "textures/accessories/suit_2.png",
+      "icon": "textures/icons/icon_suit_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit3",
+      "layer": "textures/accessories/suit_3.png",
+      "icon": "textures/icons/icon_suit_3.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit4",
+      "layer": "textures/accessories/suit_4.png",
+      "icon": "textures/icons/icon_suit_4.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit5",
+      "layer": "textures/accessories/suit_5.png",
+      "icon": "textures/icons/icon_suit_5.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit6",
+      "layer": "textures/accessories/suit_6.png",
+      "icon": "textures/icons/icon_suit_6.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit7",
+      "layer": "textures/accessories/suit_7.png",
+      "icon": "textures/icons/icon_suit_7.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit8",
+      "layer": "textures/accessories/suit_8.png",
+      "icon": "textures/icons/icon_suit_8.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit9",
+      "layer": "textures/accessories/suit_9.png",
+      "icon": "textures/icons/icon_suit_9.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit10",
+      "layer": "textures/accessories/suit_10.png",
+      "icon": "textures/icons/icon_suit_10.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit11",
+      "layer": "textures/accessories/suit_11.png",
+      "icon": "textures/icons/icon_suit_11.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit12",
+      "layer": "textures/accessories/suit_12.png",
+      "icon": "textures/icons/icon_suit_12.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit13",
+      "layer": "textures/accessories/suit_13.png",
+      "icon": "textures/icons/icon_suit_13.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit14",
+      "layer": "textures/accessories/suit_14.png",
+      "icon": "textures/icons/icon_suit_14.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit15",
+      "layer": "textures/accessories/suit_15.png",
+      "icon": "textures/icons/icon_suit_15.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit16",
+      "layer": "textures/accessories/suit_16.png",
+      "icon": "textures/icons/icon_suit_16.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit17",
+      "layer": "textures/accessories/suit_17.png",
+      "icon": "textures/icons/icon_suit_17.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit18",
+      "layer": "textures/accessories/suit_18.png",
+      "icon": "textures/icons/icon_suit_18.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit19",
+      "layer": "textures/accessories/suit_19.png",
+      "icon": "textures/icons/icon_suit_19.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit20",
+      "layer": "textures/accessories/suit_20.png",
+      "icon": "textures/icons/icon_suit_20.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit21",
+      "layer": "textures/accessories/suit_21.png",
+      "icon": "textures/icons/icon_suit_21.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit22",
+      "layer": "textures/accessories/suit_22.png",
+      "icon": "textures/icons/icon_suit_22.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit23",
+      "layer": "textures/accessories/suit_23.png",
+      "icon": "textures/icons/icon_suit_23.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit24",
+      "layer": "textures/accessories/suit_24.png",
+      "icon": "textures/icons/icon_suit_24.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit25",
+      "layer": "textures/accessories/suit_25.png",
+      "icon": "textures/icons/icon_suit_25.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit26",
+      "layer": "textures/accessories/suit_26.png",
+      "icon": "textures/icons/icon_suit_26.png",
+      "status": "ok"
+    },
+    {
+      "category": "SUITS",
+      "id": "suit27",
+      "layer": "textures/accessories/suit_27.png",
+      "icon": "textures/icons/icon_suit_27.png",
+      "status": "ok"
+    },
+    {
+      "category": "BANDANAS",
+      "id": "bandage1",
+      "layer": "textures/accessories/bandage_1.png",
+      "icon": "textures/icons/icon_bandage_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "GLASSES",
+      "id": "g1",
+      "layer": "textures/accessories/glasses_1.png",
+      "icon": "textures/icons/icon_glasses_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "GLASSES",
+      "id": "g2",
+      "layer": "textures/accessories/glasses_2.png",
+      "icon": "textures/icons/icon_glasses_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "GLASSES",
+      "id": "g3",
+      "layer": "textures/accessories/glasses_3.png",
+      "icon": "textures/icons/icon_glasses_3.png",
+      "status": "ok"
+    },
+    {
+      "category": "GLASSES",
+      "id": "g4",
+      "layer": "textures/accessories/glasses_4.png",
+      "icon": "textures/icons/icon_glasses_4.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat1",
+      "layer": "textures/accessories/hat_1.png",
+      "icon": "textures/icons/icon_hat_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat2",
+      "layer": "textures/accessories/hat_2.png",
+      "icon": "textures/icons/icon_hat_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat3",
+      "layer": "textures/accessories/hat_3.png",
+      "icon": "textures/icons/icon_hat_3.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat4",
+      "layer": "textures/accessories/helmet_1.png",
+      "icon": "textures/icons/icon_helmet_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat5",
+      "layer": "textures/accessories/hat_4.png",
+      "icon": "textures/icons/icon_hat_4.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat6",
+      "layer": "textures/accessories/hat_5.png",
+      "icon": "textures/icons/icon_hat_5.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat7",
+      "layer": "textures/accessories/hat_6.png",
+      "icon": "textures/icons/icon_hat_6.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat8",
+      "layer": "textures/accessories/hat_7.png",
+      "icon": "textures/icons/icon_hat_7.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat9",
+      "layer": "textures/accessories/hat_8.png",
+      "icon": "textures/icons/icon_hat_8.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat10",
+      "layer": "textures/accessories/hat_9.png",
+      "icon": "textures/icons/icon_hat_9.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat11",
+      "layer": "textures/accessories/hat_10.png",
+      "icon": "textures/icons/icon_hat_10.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat12",
+      "layer": "textures/accessories/helmet_2.png",
+      "icon": "textures/icons/icon_helmet_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat13",
+      "layer": "textures/accessories/mask_1.png",
+      "icon": "textures/icons/icon_mask_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "HATS",
+      "id": "hat14",
+      "layer": "textures/accessories/mask_2.png",
+      "icon": "textures/icons/icon_mask_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "ACCESSORIES",
+      "id": "accessories1",
+      "layer": "textures/accessories/chain_1.png",
+      "icon": "textures/icons/icon_chain_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "ACCESSORIES",
+      "id": "accessories2",
+      "layer": "textures/accessories/bracelet_1.png",
+      "icon": "textures/icons/icon_bracelet_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "ACCESSORIES",
+      "id": "accessories3",
+      "layer": "textures/accessories/bag_1.png",
+      "icon": "textures/icons/icon_bag_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "ACCESSORIES",
+      "id": "accessories4",
+      "layer": "textures/accessories/chain_2.png",
+      "icon": "textures/icons/icon_chain_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "ACCESSORIES",
+      "id": "accessories5",
+      "layer": "textures/accessories/watch_1.png",
+      "icon": "textures/icons/icon_watch_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top1",
+      "layer": "textures/accessories/top_1.png",
+      "icon": "textures/icons/icon_top_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top2",
+      "layer": "textures/accessories/top_2.png",
+      "icon": "textures/icons/icon_top_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top3",
+      "layer": "textures/accessories/top_3.png",
+      "icon": "textures/icons/icon_top_3.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top4",
+      "layer": "textures/accessories/top_4.png",
+      "icon": "textures/icons/icon_top_4.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top5",
+      "layer": "textures/accessories/top_5.png",
+      "icon": "textures/icons/icon_top_5.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top6",
+      "layer": "textures/accessories/top_6.png",
+      "icon": "textures/icons/icon_top_6.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top7",
+      "layer": "textures/accessories/top_7.png",
+      "icon": "textures/icons/icon_top_7.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top8",
+      "layer": "textures/accessories/top_8.png",
+      "icon": "textures/icons/icon_top_8.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top9",
+      "layer": "textures/accessories/top_9.png",
+      "icon": "textures/icons/icon_top_9.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top10",
+      "layer": "textures/accessories/top_10.png",
+      "icon": "textures/icons/icon_top_10.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top11",
+      "layer": "textures/accessories/top_11.png",
+      "icon": "textures/icons/icon_top_11.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top12",
+      "layer": "textures/accessories/top_12.png",
+      "icon": "textures/icons/icon_top_12.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top13",
+      "layer": "textures/accessories/top_13.png",
+      "icon": "textures/icons/icon_top_13.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top14",
+      "layer": "textures/accessories/top_14.png",
+      "icon": "textures/icons/icon_top_14.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top15",
+      "layer": "textures/accessories/top_15.png",
+      "icon": "textures/icons/icon_top_15.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top16",
+      "layer": "textures/accessories/top_16.png",
+      "icon": "textures/icons/icon_top_16.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top17",
+      "layer": "textures/accessories/top_17.png",
+      "icon": "textures/icons/icon_top_17.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top18",
+      "layer": "textures/accessories/top_18.png",
+      "icon": "textures/icons/icon_top_18.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top19",
+      "layer": "textures/accessories/top_19.png",
+      "icon": "textures/icons/icon_top_19.png",
+      "status": "ok"
+    },
+    {
+      "category": "OUTERWEAR",
+      "id": "top20",
+      "layer": "textures/accessories/top_20.png",
+      "icon": "textures/icons/icon_top_20.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHIRTS",
+      "id": "shirt1",
+      "layer": "textures/accessories/tshirt_1.png",
+      "icon": "textures/icons/icon_tshirt_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHIRTS",
+      "id": "shirt2",
+      "layer": "textures/accessories/tshirt_2.png",
+      "icon": "textures/icons/icon_tshirt_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHIRTS",
+      "id": "shirt3",
+      "layer": "textures/accessories/tshirt_3.png",
+      "icon": "textures/icons/icon_tshirt_3.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHIRTS",
+      "id": "shirt4",
+      "layer": "textures/accessories/tshirt_4.png",
+      "icon": "textures/icons/icon_tshirt_4.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants1",
+      "layer": "textures/accessories/pants_1.png",
+      "icon": "textures/icons/icon_pants_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants2",
+      "layer": "textures/accessories/pants_2.png",
+      "icon": "textures/icons/icon_pants_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants3",
+      "layer": "textures/accessories/pants_3.png",
+      "icon": "textures/icons/icon_pants_3.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants4",
+      "layer": "textures/accessories/pants_4.png",
+      "icon": "textures/icons/icon_pants_4.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants5",
+      "layer": "textures/accessories/pants_5.png",
+      "icon": "textures/icons/icon_pants_5.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants6",
+      "layer": "textures/accessories/pants_6.png",
+      "icon": "textures/icons/icon_pants_6.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants7",
+      "layer": "textures/accessories/pants_7.png",
+      "icon": "textures/icons/icon_pants_7.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants8",
+      "layer": "textures/accessories/pants_8.png",
+      "icon": "textures/icons/icon_pants_8.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants9",
+      "layer": "textures/accessories/pants_9.png",
+      "icon": "textures/icons/icon_pants_9.png",
+      "status": "ok"
+    },
+    {
+      "category": "PANTS",
+      "id": "pants10",
+      "layer": "textures/accessories/pants_10.png",
+      "icon": "textures/icons/icon_pants_10.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes1",
+      "layer": "textures/accessories/shoes_1.png",
+      "icon": "textures/icons/icon_shoes_1.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes2",
+      "layer": "textures/accessories/shoes_2.png",
+      "icon": "textures/icons/icon_shoes_2.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes3",
+      "layer": "textures/accessories/shoes_3.png",
+      "icon": "textures/icons/icon_shoes_3.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes4",
+      "layer": "textures/accessories/shoes_4.png",
+      "icon": "textures/icons/icon_shoes_4.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes5",
+      "layer": "textures/accessories/shoes_5.png",
+      "icon": "textures/icons/icon_shoes_5.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes6",
+      "layer": "textures/accessories/shoes_6.png",
+      "icon": "textures/icons/icon_shoes_6.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes7",
+      "layer": "textures/accessories/shoes_7.png",
+      "icon": "textures/icons/icon_shoes_7.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes8",
+      "layer": "textures/accessories/shoes_8.png",
+      "icon": "textures/icons/icon_shoes_8.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes9",
+      "layer": "textures/accessories/shoes_9.png",
+      "icon": "textures/icons/icon_shoes_9.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes10",
+      "layer": "textures/accessories/shoes_10.png",
+      "icon": "textures/icons/icon_shoes_10.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes11",
+      "layer": "textures/accessories/shoes_11.png",
+      "icon": "textures/icons/icon_shoes_11.png",
+      "status": "ok"
+    },
+    {
+      "category": "SHOES",
+      "id": "shoes12",
+      "layer": "textures/accessories/shoes_12.png",
+      "icon": "textures/icons/icon_shoes_12.png",
+      "status": "missing_layer",
+      "candidateLayer": "textures/accessories/shoes_13.png"
+    }
+  ]
+}

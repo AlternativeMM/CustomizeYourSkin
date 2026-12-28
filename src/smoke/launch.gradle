@@ -1,0 +1,13 @@
+// Run only via gradlew runClient -I src/smoke/launch.gradle --no-configuration-cache.
+allprojects {
+    afterEvaluate {
+        sourceSets.client.java.srcDir("src/smoke/java")
+        tasks.processResources {
+            inputs.property("wardrobeSmoke", true)
+            filesMatching("fabric.mod.json") {
+                filter { line -> line.replace('"net.alternative.customizeyourskin.CustomizeYourSkinClient"',
+                    '"net.alternative.customizeyourskin.CustomizeYourSkinClient", "net.alternative.customizeyourskin.WardrobeSmoke"') }
+            }
+        }
+    }
+}
