@@ -1,120 +1,180 @@
 # Customize Your Skin · Fabric 26.3
 
-Клиентский мод для Minecraft Java Edition 26.3. Проект основан на [официальном шаблоне Fabric для 26.3](https://github.com/FabricMC/fabric-example-mod/tree/26.3). Используются имена классов Mojang без Yarn.
+Customize Your Skin is a client-side mod for Minecraft Java Edition 26.3. Try on 104 built-in items, import your own clothing, and preview an outfit on Steve or Alex. You can also mark hair that should stay visible over clothing and align glasses with your skin's eyes.
 
-## Установка и управление
+## Installation
 
-В профиле Minecraft 26.3 с Fabric Loader 0.20.1 установите Fabric API для 26.3. Проверенная версия API — `0.170.0+26.3`. Положите `customizeyourskin-1.1.16+26.3.jar` из `build/libs` в папку `mods` этого профиля. Архив с суффиксом `-sources` содержит исходники.
+1. Set up a Minecraft 26.3 profile with Fabric Loader 0.20.1 or later and Java 25.
+2. Install Fabric API for Minecraft 26.3. The tested version is `0.170.0+26.3`.
+3. Copy `customizeyourskin-1.1.16+26.3.jar` from `build/libs` into the profile's `mods` folder. The JAR ending in `-sources.jar` contains the source code.
 
-1. Нажмите **Гардероб** под моделью игрока на главном экране или в меню паузы по Esc. Модель можно вращать мышью в обоих меню.
-2. Выберите PNG 64×64 через «Загрузить PNG» или перетащите файл в окно редактора. Отметьте волосы и глаза или нажмите «Пропустить». Без файла можно примерять одежду на стандартной модели.
-3. Выберите значок категории слева. При наведении появится название. Щелчок по вещи надевает или снимает её, колесо мыши прокручивает сетку. Потяните модель мышью, чтобы повернуть её. Кнопка под моделью переключает Steve и Alex.
-4. **«Сохранить» записывает комплект на диск и отправляет собранный PNG в аккаунт Minecraft.** Для отправки требуется действующая сессия. При сетевой ошибке локальный комплект остаётся в профиле. «Назад» и Esc закрывают примерку без сохранения новых изменений.
+## Try on an outfit
 
-## Подгонка рук Steve → Alex
+1. Click **Wardrobe** below the player model on the title screen or in the pause menu (**Esc**). You can drag the model to rotate it in either menu.
+2. Click **Import PNG** or drop a 64×64 skin PNG into the wardrobe outside the **Custom** tab. Mark the hair and eyes or click **Skip**. You can also try on clothes with a default model before importing a skin.
+3. Choose a category on the left. Hover over an icon to see its name. Click an item to put it on or take it off, and scroll to see more items.
+4. Drag the preview to rotate your character. Use the button below the model to switch between **Steve (Wide)** and **Alex (Slim)**.
 
-При выборе Alex гардероб проверяет базовый скин и каждую вещь отдельно. Если в областях, которые использует только Steve, есть видимые пиксели, мод сужает руки с четырёх пикселей до трёх на обоих слоях. Боковые грани сохраняют ширину. На остальных гранях остаются края и один из двух средних пикселей. В приоритете разметка волос и контрастные детали. Мелкий рисунок при сужении может измениться.
+**Save writes the outfit to disk and uploads the finished skin to your Minecraft account.** You need to import a base skin before saving and sign in to Minecraft for the upload. If the upload fails, the local profile still contains your outfit. Click **Back** or press **Esc** to leave without saving outfit changes.
 
-Миниатюры, примерка и отправка скина используют подогнанные текстуры. Исходные PNG и разметка хранятся в исходных координатах. При возврате на Steve гардероб снова берёт оригиналы. Обратного расширения узких рукавов нет.
+### Favorites and headwear
 
-## Избранное и категории
+Right-click an item or click the star in the top-right corner of its card to add it to **Favorites**. Repeat either action to remove it. The star tab lists items in the order you added them and lets you combine items from different categories.
 
-Нажмите правой кнопкой по вещи или левой по звёздочке в правом верхнем углу карточки. Повторный щелчок тем же способом уберёт отметку. Вкладка со звездой показывает вещи в порядке добавления. Из неё можно примерять вещи разных категорий вместе. Кнопка «Снять всё» сохраняет отметки. Избранное записывается сразу в `favorites.json`, даже если выйти из примерки через Esc.
+The mod writes changes to `favorites.json` immediately. **Remove all** takes off the outfit and keeps your favorites. Pressing **Esc** also keeps your favorites.
 
-Повязка находится в «Головных уборах» и занимает один слот с шапкой. При загрузке прежнего профиля повязка переходит в этот слот. Если были выбраны обе вещи, остаётся шапка.
+Headbands share the **Headwear** slot with hats. When you open an older profile, the mod moves the headband into that slot. If the profile had both a hat and a headband equipped, the hat takes precedence.
 
-При переносе в другую игровую папку скопируйте `profile.json`, `base_skin.png` и при наличии `favorites.json` и папки `hair` и `custom` из `config/customizeyourskin`. Папка `run` используется только клиентом разработки.
+### How sleeves fit Alex
 
-## Своя одежда в Custom
+When you switch to Alex, the wardrobe checks the base skin and each item separately. Visible pixels in areas used only by Steve indicate a wide texture. The mod narrows both arm layers from four pixels to three while keeping the side faces at their original width.
 
-1. Откройте **Custom** (папка с плюсом) и нажмите **+** в первой ячейке. В форме нажмите «Выбрать PNG». Можно сразу перетащить один файл PNG 64×64 во вкладку Custom или в форму. В остальных вкладках перетаскивание меняет базовый скин.
-2. Задайте название и выберите одну из восьми категорий по значку. Категория задаёт слот и порядок наложения. Новая кофта заменяет другую кофту при надевании, учитывает разметку волос. Очки используют высоту глаз.
-3. Для обычных текстур оставьте «Авто (обе модели)». Если у широкого рукава прозрачная спинка и автоопределение пропустило его, выберите Steve. Такая вещь останется на Alex с подогнанными руками. Для готовой узкой текстуры выберите Alex, чтобы отключить подгонку. При переходе на Steve вещь с пометкой Alex снимается.
-4. Для готовой вещи оставьте фон прозрачным. Если у вас целый скин, нажмите **«Выделить вещь»**. Отметьте нужные пиксели на внутреннем и внешнем слоях, проверьте результат кнопкой «Примерить» и нажмите «Готово». До сохранения можно вернуться к выделению. В библиотеку попадёт только выделенная часть. Без выделения в качестве одежды будет использован весь PNG.
-5. Проверьте вращаемую модель и нажмите **«Добавить»**. Это локальная операция. Наденьте вещь в Custom или в её обычной категории. Кнопка «Сохранить» в основном гардеробе по-прежнему отправляет собранный скин в аккаунт.
+On each remaining face, the mod keeps both edges and one of the two middle pixels. It favors marked hair and high-contrast details. Fine patterns can change slightly.
 
-Карточки пользовательской одежды отмечены бирюзовым карандашом. Щелчок по нему открывает изменение названия, категории, модели и текстуры. ПКМ и звёздочка работают так же, как для встроенных вещей. После подтверждения удаления папка переносится в `custom/.trash`, вещь снимается и убирается из избранного. Исходный файл вне библиотеки остаётся на месте.
+Thumbnails, the preview, and the uploaded skin all use the fitted textures. The mod keeps the original PNGs and stores masks in the original pixel coordinates. Switching back to Steve restores the originals. The mod does not widen slim sleeves.
 
-### Файлы библиотеки
+## Hair and eye masks
 
-Нажмите «Папка» в Custom. Каждая вещь хранится в `config/customizeyourskin/custom/<id>/` в двух файлах. `texture.png` — копия текстуры 64×64. `item.json` содержит настройки. Minecraft показывает миниатюру вещи на объёмной модели с обоими слоями текстуры. Уже добавленные вещи получают новые миниатюры автоматически.
+The mask editor opens after you import a skin. You can reopen it with **Masks** in the wardrobe.
+
+### Keep hair visible over clothing
+
+On the **Hair** tab, mark the strands that should appear over clothing, such as long hair across the shoulders or back. The turquoise highlight appears only in the editor. Drag the model on the right to rotate it, then click **Try on** to see the current outfit.
+
+| Control | Action |
+| --- | --- |
+| **Brush** | Mark pixels. |
+| **Eraser** or right-click | Remove pixels from the selection. |
+| **Fill** | Select connected pixels of exactly the same color. |
+| **Pick color** | Select all matching pixels on the same layer of the same body part. |
+| **Both layers** | Cycle between both layers, the inner layer, and the outer layer for viewing and editing. |
+| Mouse wheel | Zoom in or out. |
+| Hold the middle mouse button and drag | Pan across the texture. |
+| **Ctrl+Z** / **Ctrl+Y** | Undo or redo a change. |
+
+Marked hair appears over T-shirts, outerwear, pants, shoes, and the parts of a suit below the head. Accessories, glasses, headwear, and suit hoods on the head take precedence over hair.
+
+### Align glasses with the eyes
+
+1. Open **Masks** and select **Eyes**. On the enlarged 8×8 face, mark the full height of both eyes. Switch to **Outer layer** if the eyes are drawn there.
+2. The preview shows glasses automatically. Click **Pair 1/4** to cycle through the built-in frames without equipping them. Use **Hide glasses** and **Try glasses** to compare the fit with the original face.
+3. Click **Done** to save the masks, then equip a pair in the **Glasses** category.
+
+The mod centers the lenses vertically between the highest and lowest marked rows. The temples and strap move with the lenses. The frame keeps its width and stays within the head texture.
+
+The wardrobe includes four built-in pairs. Three legacy heights of the black frames share one card. Older outfits keep their saved height until you mark the eyes. Each pair appears only once in **Favorites**.
+
+### Save or clear masks
+
+**Done** saves both masks locally in `config/customizeyourskin/hair`. The original PNG and your Minecraft account stay unchanged. Masks follow the skin's pixel data, so renaming the file keeps the masks. Changing the pixels requires new masks.
+
+Press **Esc** or click **Skip** to keep the previous masks. To reset just one tab, click **Clear** on that tab and then **Done**. Clearing **Eyes** restores the default glasses height and keeps the hair mask.
+
+## Add custom clothing
+
+1. Open **Custom** (the folder with a plus sign), click **+** in the first cell, then click **Choose PNG**. You can also drop one 64×64 PNG onto the **Custom** tab or the item form. Dropping a file on another wardrobe tab replaces the base skin.
+2. Name the item and choose one of the eight category icons. The category determines the equipment slot and drawing order. Equipping a jacket replaces the current jacket. Custom clothing respects hair masks, and custom glasses use the marked eye height.
+3. Choose the source model using the table below.
+4. For a standalone clothing texture, keep the background transparent. For a full skin, click **Select clothing**, mark the pixels you want on both layers, and check the result with **Try on**. Click **Done** to use only the selected pixels. You can revise the selection before saving. Without a selection, the entire PNG becomes the item.
+5. Rotate the preview to check the fit, then click **Add item**. This saves the item locally. Equip it from **Custom** or its regular category. **Save** in the main wardrobe uploads the finished skin to your account.
+
+| Source model | When to use it |
+| --- | --- |
+| **Auto (both models)** | The default for most textures. The mod checks whether the sleeves need narrowing. |
+| **Steve (Wide)** | Use this if auto-detection misses wide sleeves, for example when the backs are transparent. The item stays equipped on Alex with fitted sleeves. |
+| **Alex (Slim)** | Use this for sleeves already drawn for Alex. The mod skips conversion and removes the item when you switch to Steve. |
+
+Click the turquoise pencil on a custom item to edit its name, category, model, or texture. Favorites work the same way as for built-in items. Confirming **Delete** moves the item's folder to `custom/.trash`, unequips the item, and removes it from Favorites. The original PNG outside the library stays in place.
+
+### Manage the library on disk
+
+Click **Folder** in **Custom** to open the library. Each item lives in `config/customizeyourskin/custom/<id>/` and contains two files.
+
+| File | Contents |
+| --- | --- |
+| `texture.png` | A 64×64 copy of the clothing texture. |
+| `item.json` | The item's name, category, and source model. |
+
+Here is a sample `item.json` for a mint sweater.
 
 ```json
 {
-  "name": "Мятная кофта",
+  "name": "Mint sweater",
   "category": "OUTERWEAR",
   "model": "BOTH"
 }
 ```
 
-Для ручного добавления используйте уникальную подпапку из 1–80 строчных латинских букв, цифр, знаков `-` или `_`. Имя папки — постоянный ID для комплекта и избранного. Категории — `PANTS`, `SHOES`, `SHIRTS`, `OUTERWEAR`, `ACCESSORIES`, `GLASSES`, `HATS`, `SUITS`. Модели — `BOTH`, `WIDE`, `SLIM`. После внешних изменений нажмите «Обновить». Если папка не читается, мод пропустит её и запишет причину в журнал.
+To add an item manually, create a unique folder with a name of 1–80 lowercase English letters, digits, hyphens, or underscores. The folder name is the permanent ID used by outfits and favorites.
 
-## Сборка
+- Valid categories are `PANTS`, `SHOES`, `SHIRTS`, `OUTERWEAR`, `ACCESSORIES`, `GLASSES`, `HATS`, and `SUITS`.
+- Valid models are `BOTH`, `WIDE`, and `SLIM`.
 
-Нужен JDK 25. В этой рабочей папке на Windows файл `gradle-local.bat` выбирает локальный JDK из `.dev/jdk`, если он есть. В остальных случаях используется обычный Gradle Wrapper с Java из окружения.
+Click **Reload** after changing files outside the game. The mod skips unreadable item folders and logs the reason. Minecraft generates 3D thumbnails automatically for new and existing items using both texture layers and the selected arm width.
+
+### Move your wardrobe to another game directory
+
+Copy `profile.json` and `base_skin.png` from `config/customizeyourskin` to the same location in the new game directory. Include `favorites.json` and the `hair` and `custom` folders if present. The development client uses the `run` directory.
+
+## Development
+
+The project uses the [official Fabric example mod for 26.3](https://github.com/FabricMC/fabric-example-mod/tree/26.3) and Mojang's class names without Yarn mappings. Dependency versions are in [gradle.properties](gradle.properties).
+
+### Build and run
+
+Use JDK 25. In IntelliJ IDEA, set the Gradle JVM to JDK 25.
+
+On Windows, [gradle-local.bat](gradle-local.bat) uses the JDK in `.dev/jdk` when available. Otherwise, the Gradle Wrapper uses Java from your environment.
 
 ```powershell
 .\gradle-local.bat clean build
 .\gradle-local.bat runClient
 ```
 
-На других системах с JDK 25 используйте `./gradlew clean build` и `./gradlew runClient`. Для IntelliJ IDEA выберите JDK 25 в настройках Gradle JVM. Версии зависимостей указаны в `gradle.properties`.
+On macOS and Linux, run the Gradle Wrapper directly.
 
-## Значки категорий
-
-Десять пиксельных значков лежат в [textures/categories](src/main/resources/assets/customizeyourskin/textures/categories). Для замены нарисуйте белый силуэт на прозрачном фоне и сохраните PNG 16×16 под прежним именем. Интерфейс меняет цвет силуэта при наведении и выборе категории.
-
-## Добавление встроенной одежды в исходники
-
-В [каталоге](src/main/resources/assets/customizeyourskin/wardrobe.json) у каждой вещи есть постоянный ID и имя слоя. Чтобы добавить вещь в существующую категорию, положите слой PNG 64×64 в `textures/accessories` и добавьте запись в соответствующий массив. Гардероб автоматически строит 3D-миниатюры из текстур встроенных и пользовательских вещей с учётом ширины рук.
-
-```json
-{"id":"shirt5","layer":"tshirt_5.png"}
+```sh
+./gradlew clean build
+./gradlew runClient
 ```
 
-Прежние ID нужны для чтения профилей. Для `shoes12` использован файл `shoes_13.png`, поскольку в исходном проекте отсутствовал `shoes_12.png`. Порядок наложения задаёт перечисление в `Wardrobe.java`. Костюмы рисуются последними. Состав слоёв хранит `Wardrobe`, за прозрачность отвечает `SkinImages`, за текстуры клиента — `SkinTexture`. Отправка и хранение профиля отделены от экрана.
+### Add a built-in item
 
-## Глаза и посадка очков
+Place a 64×64 PNG in [textures/accessories](src/main/resources/assets/customizeyourskin/textures/accessories). Add an entry to the matching category array in [wardrobe.json](src/main/resources/assets/customizeyourskin/wardrobe.json).
 
-В гардеробе нажмите «Разметка» и выберите «Глаза». На увеличенном лице 8×8 отметьте кистью пиксели обоих глаз по всей их высоте. Для глаз, нарисованных на внешнем слое, переключите слой. Очки автоматически перемещаются по вертикали вместе с дужками и ремешком. Мод использует середину между верхним и нижним отмеченными рядами. Ширина оправы остаётся прежней. Крайние положения ограничены границами головы.
+```json
+{"id": "shirt5", "layer": "tshirt_5.png"}
+```
 
-Кнопка «Очки 1/4» переключает оправы только в примерке. Кнопка «Без очков» позволяет сравнить посадку с исходным лицом. Нажмите «Готово», чтобы запомнить разметку для этого скина. Выберите очки в гардеробе как обычно. Чтобы вернуть стандартную высоту, очистите выделение во вкладке «Глаза» и нажмите «Готово». Разметка волос останется на месте.
+Keep existing IDs stable so older profiles still load. The item `shoes12` uses `shoes_13.png` because the original project lacked `shoes_12.png`.
 
-В базовом гардеробе 104 карточки. Три высоты чёрных очков объединены в одну карточку. В разделе очков доступны четыре варианта. Старые файлы высоких оправ сохранены для совместимости. При загрузке комплекта без разметки прежняя высота сохраняется. В избранном одинаковые оправы объединяются.
+### Replace category icons
 
-## Волосы и головные уборы
+The ten pixel icons are in [textures/categories](src/main/resources/assets/customizeyourskin/textures/categories). Save each replacement as a 16×16 PNG with a white silhouette on a transparent background, keeping the original filename. The interface tints the icon on hover and when selected.
 
-После импорта PNG или по кнопке «Разметка» откроется разметка. На текстуре слева закрасьте пряди, которые должны лежать поверх одежды, например на плечах и спине. Бирюзовая подсветка видна только в редакторе. Модель справа можно вращать. Кнопка «Примерить» показывает результат с текущим комплектом.
+### How clothing layers work
 
-| Управление | Действие |
-|---|---|
-| Кисть / ПКМ | Добавить пиксели / стереть выделение |
-| Заливка | Отметить соседние пиксели точно такого же цвета |
-| Пипетка | Отметить все совпадения цвета на том же слое той же части тела |
-| Оба слоя | Переключить видимость и редактирование слоёв |
-| Колесо / зажатая средняя кнопка | Изменить масштаб / сдвинуть текстуру |
-| Ctrl+Z / Ctrl+Y | Отменить / повторить действие |
+The head, torso, arms, and legs each have an inner and an outer surface. When an upper garment covers an inner pixel with an alpha value of 254 or 255, the mod clears the corresponding outer pixel from the previous layer in a working copy. It then draws the upper garment's own details. This keeps a T-shirt visible through a jacket's neckline while hiding it under the fabric. Removing the jacket restores the underlying layers from their original textures.
 
-«Готово» сохраняет обе маски локально в `config/customizeyourskin/hair`. Исходный файл и аккаунт остаются без изменений. Маска привязана к пикселям скина, поэтому переименование файла сохраняет привязку. При изменении самих пикселей потребуется новая разметка. Esc и «Пропустить» сохраняют прежнюю разметку. Чтобы убрать разметку на одной вкладке, нажмите на ней «Очистить», затем «Готово».
+- `Wardrobe.java` tracks equipped items. Its `Category` enum sets the drawing order, with suits drawn last.
+- `SkinLayout.java` defines the texture coordinates shared by the mask editor, preview, and saved skin for both arm widths.
+- `SkinImages.java` handles transparency and applies the hair mask rules described above.
+- `SkinTexture.java` manages client textures. `SkinProfileManager.java` and `SkinUploader.java` handle local storage and uploads separately from the editor screen.
 
-Отмеченные волосы видны поверх футболок, верхней одежды, штанов, обуви и части костюма ниже головы. Аксессуары, очки, головные уборы и капюшоны костюмов на голове сохраняют свой приоритет.
+### Run checks
 
-## Слои одежды
-
-На голове, туловище, руках и ногах есть внутренняя и внешняя поверхности. Когда верхняя вещь закрывает пиксель внутренней поверхности, мод убирает в рабочей копии соответствующий пиксель предыдущего внешнего слоя. Затем он рисует детали самой верхней вещи. Так рисунок футболки остаётся видимым в вырезе кофты и скрывается под тканью. За сплошные участки принимаются пиксели с альфа-каналом 254 и 255. Разметка волос учитывается по правилам выше.
-
-Редактор разметки, примерка и сохранение используют общую схему развёртки скина в `SkinLayout.java`, которая учитывает ширину рук Steve и Alex. Снятие верхней вещи восстанавливает нижние слои из исходных текстур.
-
-## Проверки
-
-Сборка запускает `verifyWardrobe`, проверяющую ID и изображения. Для проверки в игре используйте отдельную команду.
+The build runs `verifyWardrobe` to check item IDs and images. To run the in-game smoke test on Windows, use the following command.
 
 ```powershell
 .\gradle-local.bat runClient -I src/smoke/launch.gradle --no-configuration-cache
 ```
 
-Тест открывает клиент, попиксельно проверяет все пары вещей из разных категорий на моделях Steve и Alex, проверяет профиль, создаёт отдельный мир в `run/saves`, проверяет меню паузы, модель и подмену скина, сохраняет снимки в `run/screenshots` и завершает игру. Запрос на смену скина не отправляется. Контрольные сообщения в журнале начинаются с `CYS PASS`. Для выпуска выполните обычную чистую сборку без тестового сценария.
+The test launches Minecraft, checks every cross-category item pair pixel by pixel on Steve and Alex, and verifies profile handling. It creates a separate world in `run/saves`, checks the pause menu, player model, and skin override, saves screenshots to `run/screenshots`, and closes the game. It does not upload a skin. Look for log lines beginning with `CYS PASS`.
 
-Для автоматической примерки вместо обычного теста задайте переменной окружения `CYS_FITTING` полный путь к PNG скина перед запуском той же команды. Клиент сохранит по снимку на каждую вещь в `run/fitting-*/screenshots`. Если задана и переменная `CYS_HATS_ONLY`, клиент примерит только шапки и маски. Для обычного теста уберите обе переменные.
+To run an automated fitting session instead, set `CYS_FITTING` to the full path of a skin PNG before running the same command. The client saves one screenshot per item in `run/fitting-*/screenshots`. Set `CYS_HATS_ONLY` to limit the session to headwear. Unset both variables to return to the regular smoke test.
 
-Исторический разбор версии 1.21.x хранится в [ANALYSIS-26.3.md](ANALYSIS-26.3.md). Файл `wardrobe-audit.json` относится к этому разбору, игра читает только `wardrobe.json` из ресурсов.
+For a release, run a clean build without the smoke test script.
+
+### Project history
+
+[ANALYSIS-26.3.md](ANALYSIS-26.3.md) covers the original 1.21.x project. [wardrobe-audit.json](wardrobe-audit.json) belongs to that analysis. The game loads the catalog from the bundled `wardrobe.json`.
